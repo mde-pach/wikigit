@@ -1,0 +1,1 @@
+A **split level house** is a home style with floors staggered between levels, rather than stacked directly on top of each other. Learn more about a [split level house](https://chimneysweepkingston.com/split-level-house/) and how this layout differs from other home styles.
